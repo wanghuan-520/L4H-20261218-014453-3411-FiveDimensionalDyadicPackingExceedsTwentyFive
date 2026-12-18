@@ -18,8 +18,6 @@ def ExactPacking : Prop := (
 )
 
 
-set_option maxRecDepth 10000
-set_option maxHeartbeats 0
 
 theorem disproofFrom
     (covers_raw : ∀ p ∈ raw, p = (0, 0, 0, 0, 0) ∨ p ∈ domain.map vertex)

@@ -2,8 +2,6 @@ import RawPacked
 
 namespace PackingFive
 
-set_option maxHeartbeats 0
-set_option maxRecDepth 10000
 
 def domain : List Nat := List.range count
 
